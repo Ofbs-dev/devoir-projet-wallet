@@ -1,0 +1,16 @@
+{
+    "name": "wallet/gestion-wallet",
+    "description": "Gestion de Wallet - Projet académique",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ousseynou F B SECK",
+            "email": "seck05092004@gmail.com"
+        }
+    ],
+    "require": {}
+}
